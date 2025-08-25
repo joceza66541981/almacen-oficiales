@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Devolución - Almacén Oficiales</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>🔙 Devolución de Kits</h1>
+      <p>Almacén Oficiales - Control de Inventario</p>
+      <button onclick="location.href='index.html'">← Volver</button>
+    </header>
+
+    <form class="form-responsive" onsubmit="event.preventDefault(); registrarDevolucion();">
+      <input type="text" id="nombre-devolucion" placeholder="Nombre del Oficial" required>
+      <input type="number" id="bolsa-devuelta" placeholder="N° Bolsa (1-20)" min="1" max="20" required>
+      <input type="number" id="kits-devueltos" placeholder="Kits devueltos (0-10)" min="0" max="10" required>
+      <button type="submit">Registrar Devolución</button>
+    </form>
+
+    <div style="margin-top: 20px;">
+      <button onclick="exportarDevoluciones()">📤 Exportar a Excel</button>
+    </div>
+  </div>
+
+  <script type="module" src="js/firebase-init.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/excel-export.js"></script>
+</body>
+</html>

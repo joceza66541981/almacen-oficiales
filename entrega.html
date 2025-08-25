@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Entrega - Almacén Oficiales</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>📤 Entrega de Kits</h1>
+      <p>Almacén Oficiales - Control de Inventario</p>
+      <button onclick="location.href='index.html'">← Volver</button>
+    </header>
+
+    <form class="form-responsive" onsubmit="event.preventDefault(); generarPDFEntrega();">
+      <input type="text" id="nombre-guarda" placeholder="Nombre del Oficial" required>
+      <input type="text" id="cedula-guarda" placeholder="Cédula" required>
+      <input type="date" id="fecha-devolucion" required>
+
+      <div class="checkbox-group">
+        <label><input type="checkbox" value="1"> Bolsa 1</label>
+        <label><input type="checkbox" value="2"> Bolsa 2</label>
+        <label><input type="checkbox" value="3"> Bolsa 3</label>
+        <label><input type="checkbox" value="4"> Bolsa 4</label>
+        <label><input type="checkbox" value="5"> Bolsa 5</label>
+        <label><input type="checkbox" value="6"> Bolsa 6</label>
+        <label><input type="checkbox" value="7"> Bolsa 7</label>
+        <label><input type="checkbox" value="8"> Bolsa 8</label>
+        <label><input type="checkbox" value="9"> Bolsa 9</label>
+        <label><input type="checkbox" value="10"> Bolsa 10</label>
+        <label><input type="checkbox" value="11"> Bolsa 11</label>
+        <label><input type="checkbox" value="12"> Bolsa 12</label>
+        <label><input type="checkbox" value="13"> Bolsa 13</label>
+        <label><input type="checkbox" value="14"> Bolsa 14</label>
+        <label><input type="checkbox" value="15"> Bolsa 15</label>
+        <label><input type="checkbox" value="16"> Bolsa 16</label>
+        <label><input type="checkbox" value="17"> Bolsa 17</label>
+        <label><input type="checkbox" value="18"> Bolsa 18</label>
+        <label><input type="checkbox" value="19"> Bolsa 19</label>
+        <label><input type="checkbox" value="20"> Bolsa 20</label>
+      </div>
+
+      <button type="submit">✅ Generar PDF y Guardar</button>
+    </form>
+  </div>
+
+  <script type="module" src="js/firebase-init.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/pdf-generador.js"></script>
+</body>
+</html>

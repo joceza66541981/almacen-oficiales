@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Almacén Oficiales</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div>
+        <h1>🏛️ Almacén Oficiales</h1>
+        <p>Control de Inventario de Kits</p>
+      </div>
+      <div>
+        <button id="theme-toggle">🌙</button>
+        <button onclick="logout()" class="btn-small">Salir</button>
+      </div>
+    </header>
+
+    <nav class="menu">
+      <a href="entrega.html">📤 Entrega de Kits</a>
+      <a href="devolucion.html">🔙 Devolución</a>
+    </nav>
+
+    <main class="dashboard">
+      <div class="stats-grid">
+        <div class="stat-card"><strong id="en-almacen">0</strong><small>En Almacén</small></div>
+        <div class="stat-card"><strong id="entregados">0</strong><small>Entregados</small></div>
+        <div class="stat-card"><strong id="devueltos">0</strong><small>Devueltos</small></div>
+      </div>
+    </main>
+  </div>
+
+  <script type="module" src="js/firebase-init.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

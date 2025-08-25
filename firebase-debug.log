@@ -1,0 +1,42 @@
+[debug] [2025-08-25T02:35:19.845Z] ----------------------------------------------------------------------
+[debug] [2025-08-25T02:35:19.851Z] Command:       C:\Program Files\nodejs\node.exe C:\Users\SOPORTE-TECNICO\AppData\Roaming\npm\node_modules\firebase-tools\lib\bin\firebase.js init
+[debug] [2025-08-25T02:35:19.852Z] CLI Version:   14.11.1
+[debug] [2025-08-25T02:35:19.852Z] Platform:      win32
+[debug] [2025-08-25T02:35:19.852Z] Node Version:  v22.17.1
+[debug] [2025-08-25T02:35:19.853Z] Time:          Sun Aug 24 2025 21:35:19 GMT-0500 (hora estándar de Colombia)
+[debug] [2025-08-25T02:35:19.853Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2025-08-25T02:35:20.346Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-08-25T02:35:20.347Z] > authorizing via signed-in user (johncesarzapata1981@gmail.com)
+[info] 
+     ######## #### ########  ######## ########     ###     ######  ########
+     ##        ##  ##     ## ##       ##     ##  ##   ##  ##       ##
+     ######    ##  ########  ######   ########  #########  ######  ######
+     ##        ##  ##    ##  ##       ##     ## ##     ##       ## ##
+     ##       #### ##     ## ######## ########  ##     ##  ######  ########
+
+You're about to initialize a Firebase project in this directory:
+
+  C:\Users\SOPORTE-TECNICO\Desktop\Almacen_Oficiales
+
+Before we get started, keep in mind:
+
+  * You are initializing within an existing Firebase project directory
+
+[info] 
+=== Project Setup
+[info] 
+[info] First, let's associate this project directory with a Firebase project.
+[info] You can create multiple project aliases by running firebase use --add, 
+[info] but for now we'll just set up a default project.
+[info] 
+[debug] [2025-08-25T02:38:02.058Z] Checked if tokens are valid: false, expires at: 1756038358550
+[debug] [2025-08-25T02:38:02.059Z] Checked if tokens are valid: false, expires at: 1756038358550
+[debug] [2025-08-25T02:38:02.059Z] > refreshing access token with scopes: []
+[debug] [2025-08-25T02:38:02.064Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-08-25T02:38:02.064Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-08-25T02:38:02.853Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-08-25T02:38:02.853Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-08-25T02:38:02.874Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects pageSize=100
+[debug] [2025-08-25T02:38:03.659Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects 200
+[debug] [2025-08-25T02:38:03.660Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects [omitted]
